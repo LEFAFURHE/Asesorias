@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Asesorías Técnicas Agropecuarias Integrales S.A.S.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:#0f2027;
+color:#333;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+padding:10px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+nav img{height:40px;}
+
+nav a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+font-size:14px;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:linear-gradient(135deg,#1F4E79,#28a745);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero img{
+width:120px;
+background:white;
+border-radius:50%;
+padding:10px;
+margin-bottom:20px;
+}
+
+.hero h1{font-size:24px;}
+.hero p{font-size:14px;margin-top:10px;}
+
+.btn{
+margin-top:20px;
+padding:12px 20px;
+background:#25D366;
+color:white;
+border-radius:8px;
+text-decoration:none;
+}
+
+/* SECCIONES */
+section{
+padding:60px 20px;
+background:white;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#1F4E79;
+}
+
+/* SERVICIOS */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* CONTACTO */
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:block;
+margin:10px auto;
+width:250px;
+padding:12px;
+border-radius:8px;
+color:white;
+text-decoration:none;
+}
+
+.whatsapp{background:#25D366;}
+.call{background:#007BFF;}
+.email{background:#6c757d;}
+
+/* MAPA */
+.map iframe{
+width:100%;
+height:300px;
+border:0;
+border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+background:#0f2027;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* FLOAT */
+.float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<img src="Logomio.png">
+<div>
+<a href="#">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<img src="Logomio.png">
+<h1>Asesorías Técnicas Agropecuarias Integrales S.A.S.</h1>
+<p>Soluciones profesionales para el sector agropecuario</p>
+
+<a class="btn" target="_blank"
+href="https://wa.me/573152877554?text=Hola,%20quiero%20asesoría">
+💬 Contactar por WhatsApp
+</a>
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+<div class="container">
+<h2>Servicios</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Asistencia Técnica</h3>
+<p>Optimización productiva de cultivos y ganadería.</p>
+</div>
+
+<div class="card">
+<h3>Proyectos Productivos</h3>
+<p>Formulación y ejecución de proyectos rurales.</p>
+</div>
+
+<div class="card">
+<h3>Estudios de Suelos</h3>
+<p>Análisis técnico para maximizar rendimiento.</p>
+</div>
+
+<div class="card">
+<h3>Georreferenciación</h3>
+<p>Ubicación y levantamiento de información SIG.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+<div class="container contact">
+<h2>Contacto</h2>
+
+<a class="whatsapp" target="_blank"
+href="https://wa.me/573152877554">💬 WhatsApp</a>
+
+<a class="call" href="tel:+573152877554">📞 Llamar</a>
+
+<a class="email" href="mailto:asesoriasagropecuarias.sas@gmail.com">✉️ Email</a>
+
+</div>
+</section>
+
+<!-- MAPA -->
+<section class="map">
+<div class="container">
+<h2>Ubicación</h2>
+
+<iframe src="https://maps.google.com/maps?q=Cereté%20Cordoba&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Asesorías Técnicas Agropecuarias Integrales S.A.S.
+</footer>
+
+<!-- FLOAT -->
+<a class="float" target="_blank"
+href="https://wa.me/573152877554">💬</a>
+
+</body>
+</html>
